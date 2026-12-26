@@ -10,15 +10,7 @@ The platform acts as an intelligent front-office employee that helps businesses 
 
 ---
 
-## Project Status
 
-**Status:** Architecture & Foundation Phase
-
-FrontDesk AI is currently in its architecture and initial development phase. The system design, service boundaries, database ownership, technology choices, and implementation roadmap have been defined.
-
-Features and integrations are planned; they should not be considered production-ready until implemented and tested.
-
----
 
 ## The Problem
 
